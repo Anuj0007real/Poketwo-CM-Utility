@@ -1,0 +1,17 @@
+{
+  "name": "poketwo-cm-utility",
+  "version": "1.0.0",
+  "description": "Private Bot Made By Anuj",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "Anuj",
+  "license": "ISC",
+  "dependencies": {
+    "discord.js": "^14.25.1",
+    "dotenv": "^17.2.3",
+    "fs": "^0.0.2"
+  }
+}
